@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday Jaan 💖</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #000000, #2b002b);
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    .container {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 30px;
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      font-size: 3rem;
+      color: #ff77c6;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h2 {
+      color: #ffb6e6;
+      margin-top: 10px;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    .card {
+      background: rgba(255, 192, 203, 0.08);
+      border: 1px solid rgba(255, 192, 203, 0.3);
+      border-radius: 20px;
+      padding: 30px;
+      margin-top: 30px;
+      max-width: 500px;
+      animation: float 4s ease-in-out infinite;
+      backdrop-filter: blur(10px);
+    }
+
+    .card p {
+      font-size: 1.1rem;
+      color: #ffe6f5;
+      line-height: 1.6;
+    }
+
+    .heart {
+      position: fixed;
+      bottom: -20px;
+      color: #ff77c6;
+      font-size: 20px;
+      animation: rise 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    @keyframes rise {
+      from {
+        transform: translateY(0) scale(1);
+        opacity: 1;
+      }
+      to {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #ffb6e6;
+      opacity: 0.8;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff77c6;
+      color: #000;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ffb6e6;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Happy Birthday Fadiya 🎂</h1>
+    <h2>My Jaan 💖</h2>
+
+    <div class="card">
+      <p>
+        Happy Birthday to the prettiest soul 💕<br><br>
+        Fadiya, you make the world softer, brighter, and so much more beautiful just by being in it.
+        I hope your day is filled with love, smiles, and all the happiness you deserve 🌸<br><br>
+        You are special, you are loved, and you will always be my <b>Jaan</b> 🖤🎀
+      </p>
+      <button onclick="showLove()">Click for a surprise 💌</button>
+    </div>
+
+    <footer>
+      Made with love 🖤💖
+    </footer>
+  </div>
+
+  <script>
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "💖";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (Math.random() * 3 + 4) + "s";
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+        heart.remove();
+      }, 7000);
+    }
+
+    setInterval(createHeart, 300);
+
+    function showLove() {
+      alert("You are deeply loved, Jaan 🖤🎀 Happy Birthday 💕");
+    }
+  </script>
+
+</body>
+</html>
